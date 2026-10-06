@@ -28,10 +28,10 @@ DELIVERABLE
     This file, with your comments and your code.
 """
 
-# 1. In:
-# 2. Process:
-# 3. Out:
-# 4. My stop condition, my attempt limit, my summary:
+# 1. In:user enters yes or no
+# 2. Process: check if the user wants to continue or not
+# 3. Out: tells the user if they want to continue or not
+# 4. My stop condition, my attempt limit, my summary: continues till the user enters no 
 
 
 # Your code below

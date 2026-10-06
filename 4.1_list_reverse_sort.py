@@ -25,10 +25,26 @@ DELIVERABLE
     This file, with your comments and your code.
 """
 
-# 1. In:
-# 2. Process:
-# 3. Out:
-# 4. My four orders, and which ones modify the original:
+# 1. In:a list of numbers
+# 2. Process:reversing, adding a number and removing the first number from the list
+# 3. Out:prints the modified list 
+# 4. My four orders, and which ones modify the original: original does not modify the list
+#    reversed list does not modify the list
+#    adding a number modifies the list
 
 
 # Your code below
+list1 = [10,8,15,28,25,30,20]
+
+print(list1)
+
+print("Original list:", list1)
+
+list1.reverse()
+print("Reversed list:", list1)
+
+list1.append(44)
+print("After adding 44:", list1)
+
+list1.pop(0)
+print("After removing first item:", list1)

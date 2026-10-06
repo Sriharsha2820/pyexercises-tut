@@ -24,10 +24,11 @@ DELIVERABLE
     This file, with your comments and your code.
 """
 
-# 1. In:
-# 2. Process:
-# 3. Out:
-# 4. What I compute for each item, and why it is worth showing:
+# 1. In: print the name 5 times
+# 2. Process: use a for loop to print the name 5 times
+# 3. Out: prints the name 5 times
+# 4. What I compute for each item, and why it is worth showing: compute then lenght of each name
+#    it's worth showing because it shows the length of each name in the list
 
 
 # Your code below
@@ -52,3 +53,12 @@ for i in range (1,5):
 
     for name in list_names:
         print(name)
+
+list_names = ["John", "Mary", "Peter", "Lucy"]
+
+for i in range(len(list_names)):
+    name = list_names[i]
+
+    print("Position:", i + 1,
+          "Name:", name,
+          "Length:", len(name))
