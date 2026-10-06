@@ -26,10 +26,10 @@ DELIVERABLE
     This file, with your comments and your code.
 """
 
-# 1. In:
-# 2. Process:
-# 3. Out:
-# 4. What my list is about, and what I computed from it:
+# 1. In: user enters a list of numbers
+# 2. Process: sorting the list
+# 3. Out: displaying the list and sorting it later
+# 4. What my list is about, and what I computed from it: list is random numbers and removing the last number from the list
 
 
 # Your code below

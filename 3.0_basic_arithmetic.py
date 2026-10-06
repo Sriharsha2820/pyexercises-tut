@@ -24,11 +24,11 @@ DELIVERABLE
     This file, with your comments and your code.
 """
 
-# 1. In:
-# 2. Process:
-# 3. Out:
-# 4. What happens when the second number is zero, and why:
-
+# 1. In:user enters two numbers
+# 2. Process: performing arithmetic operations
+# 3. Out: displaying the results of the operations
+# 4. What happens when the second number is zero, and why:displays the numbers for three operations 
+# and for division displays zerodivisionerror.
 
 # Your code below
 number1 = int(input("enter 1st number"))

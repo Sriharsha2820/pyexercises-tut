@@ -23,10 +23,10 @@ DELIVERABLE
     This file, with your comments and your code.
 """
 
-# 1. In:
-# 2. Process:
-# 3. Out:
-# 4. My object, my five fields, and why those:
+# 1. In:user enters name,age and city
+# 2. Process: gathering the information
+# 3. Out: displaying the details 
+# 4. My object, my five fields, and why those:adding the role and removing the city
 
 
 # Your code below

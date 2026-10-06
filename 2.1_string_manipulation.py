@@ -24,10 +24,19 @@ DELIVERABLE
     This file, with your comments and your code.
 """
 
-# 1. In:
-# 2. Process:
-# 3. Out:
-# 4. My four transformations, and when each is useful:
+# 1. In:user enters a sentence
+# 2. Process: converting the text to uppercase
+# 3. Out:the text is displayed in uppercase
+# 4. My four transformations, and when each is useful: checking if the sentence starts with A,
+#     then converting it to uppercase
 
 
 # Your code below
+userinput = input("Enter a sentence: ")
+userinput = userinput.upper()
+print("Uppercase:", userinput)
+
+if userinput.startswith("A"):
+    print("The input starts with A.")
+else:
+    print("The input does not start with A.")

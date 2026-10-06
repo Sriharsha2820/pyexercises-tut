@@ -38,9 +38,10 @@ DELIVERABLE
 while True:
     choice = input("Do you want to continue? yes/no")
 
-    if choice.lower() == "no"
+    if choice.lower() == "no":
         print("exiting the loop")
-        elif choice.lower() == "yes"
+        break
+    elif choice.lower() == "yes":
         print("continuing")
     else:
         print("invalid choice")

@@ -24,10 +24,25 @@ DELIVERABLE
     This file, with your comments and your code.
 """
 
-# 1. In:
-# 2. Process:
-# 3. Out:
-# 4. What happens on 0, on a negative number, on a very large number:
-
+# 1. In: asking the user for numbers 
+# 2. Process:checking if the numbers are odd or even
+# 3. Out: displaying even or odd for each numbers
+# 4. What happens on 0, on a negative number, on a very large number: when its 0 it says 0 is neither odd nor even, 
+#  when its negative it says the number is negative.
 
 # Your code below
+number = int(input("enter a number:"))
+
+if number == 0:
+    print("0 is neither odd nor even")
+elif number < 0:
+    print("The number is negative")
+elif number > 1000:
+    print("The number is very large")
+
+else:
+    for i in range(1, number + 1):
+        if i % 2 == 0:
+            print(i, "is even")
+        else:
+            print(i,"is odd")
